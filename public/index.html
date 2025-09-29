@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Voice Dashboard Demo</title>
+    <!-- Material Design Lite -->
+    <link
+      rel="stylesheet"
+      href="https://code.getmdl.io/1.3.0/material.indigo-pink.min.css"
+    />
+    <script defer src="https://code.getmdl.io/1.3.0/material.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+    />
+    <style>
+      body {
+        background: #212121;
+        color: #fff;
+        font-family: "Roboto", Arial, sans-serif;
+        transition: background 0.3s;
+      }
+      .container {
+        max-width: 600px;
+        margin: 40px auto;
+        background: #2c2c2c;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 2px 16px #111;
+      }
+      .mdl-button--fab {
+        background: #3f51b5 !important;
+      }
+      #voiceBtn {
+        margin-bottom: 16px;
+      }
+      #response {
+        margin-top: 20px;
+        min-height: 40px;
+        font-size: 1.1em;
+      }
+      .activity {
+        margin-top: 24px;
+        background: #232323;
+        border-radius: 8px;
+        padding: 16px;
+      }
+      .about,
+      .techstack {
+        margin-top: 32px;
+        background: #232323;
+        border-radius: 8px;
+        padding: 16px;
+      }
+      .dark-toggle {
+        position: fixed;
+        top: 16px;
+        right: 16px;
+      }
+      .share-btn {
+        margin-top: 16px;
+      }
+      table {
+        width: 100%;
+        background: #232323;
+        color: #fff;
+      }
+      th,
+      td {
+        padding: 8px;
+        text-align: left;
+      }
+      th {
+        background: #3f51b5;
+      }
+      tr:nth-child(even) {
+        background: #292929;
+      }
+      .mdl-spinner {
+        margin-left: 8px;
+      }
+    </style>
+  </head>
+  <body>
+    <button
+      class="mdl-button mdl-js-button mdl-button--icon dark-toggle"
+      id="darkToggle"
+      title="Toggle dark mode"
+    >
+      <i class="material-icons">brightness_6</i>
+    </button>
+    <div class="container">
+      <h2 style="margin-bottom: 8px">AI Voice Dashboard Demo</h2>
+      <div style="font-size: 1.1em; margin-bottom: 18px">
+        Future of Web: Natural Language + AI + Real-Time Data
+      </div>
+      <button
+        id="voiceBtn"
+        class="mdl-button mdl-js-button mdl-button--fab mdl-button--colored"
+        title="Speak"
+      >
+        <i class="material-icons">keyboard_voice</i>
+      </button>
+      <span
+        id="loadingSpinner"
+        class="mdl-spinner mdl-js-spinner is-active"
+        style="display: none"
+      ></span>
+      <div id="response"></div>
+      <button
+        class="mdl-button mdl-js-button mdl-button--raised mdl-button--accent share-btn"
+        id="shareLinkedIn"
+      >
+        <i class="material-icons">share</i> Share on LinkedIn
+      </button>
+      <div class="activity" id="activityPanel">
+        <h4>Recent Activity</h4>
+        <ul id="activityList" style="list-style: none; padding-left: 0"></ul>
+      </div>
+      <div class="about">
+        <h4>About</h4>
+        <p>
+          This demo showcases the future of web apps: voice-driven, AI-powered,
+          and real-time. Built by a 5-year experienced web developer using
+          Node.js, Express, MongoDB, OpenAI GPT & Whisper, and Material Design.
+          Deployable on Hugging Face Spaces.
+        </p>
+      </div>
+      <div class="techstack">
+        <h4>Tech Stack</h4>
+        <ul>
+          <li>Node.js + Express (Backend API)</li>
+          <li>MongoDB Atlas (Cloud Database)</li>
+          <li>OpenAI GPT (Natural Language Command Parsing)</li>
+          <li>OpenAI Whisper (Speech-to-Text)</li>
+          <li>Material Design Lite (UI)</li>
+          <li>Hugging Face Spaces (Deployment)</li>
+        </ul>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
